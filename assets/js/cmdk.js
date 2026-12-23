@@ -34,7 +34,7 @@
 
   var COMMANDS = [
     { g: 'Go to', label: 'Home',     keys: 'start index top about',                       run: go('') },
-    { g: 'Go to', label: 'Projects', keys: 'work librepcb mcp game boy chip8 smartwatch chaos bojon', run: go('projects/') },
+    { g: 'Go to', label: 'Projects', keys: 'work rea reverse engineering edith quest librepcb mcp game boy chip8 smartwatch chaos bojon', run: go('projects/') },
 
     { g: 'Actions', label: 'Copy email address', keys: 'clipboard mail contact', meta: EMAIL, run: copyEmail },
     { g: 'Actions', label: 'Send an email',      keys: 'mailto contact write',     run: function () { close(); location.href = 'mailto:' + EMAIL; } },
